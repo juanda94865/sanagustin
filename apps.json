@@ -39,5 +39,18 @@
     ],
     "actividad": "Primera Clase",
     "url": "https://santiago1902200.github.io/Semaforo/"
+  },
+  {
+    "nombreapp": "Decisiones automaticas",
+    "descripcion": "Simula un semáforo en HTML, CSS y JavaScript. Modo manual y automático.",
+    "icono": "https://cdn-icons-png.flaticon.com/512/346/346844.png",
+    "grupo": "martes",
+    "fecha": "2026-02-10",
+    "id": 1,
+    "integrantes": [
+      "Juan Suarez"
+    ],
+    "actividad": "Primera Clase",
+    "url": "https://santiago1902200.github.io/Semaforo/"
   }
 ]
